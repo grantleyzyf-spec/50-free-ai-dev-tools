@@ -1,0 +1,682 @@
+{
+  "checked_at": "2026-12-22",
+  "real200_version": "0.5.4",
+  "total": 50,
+  "counts": {
+    "ok": 38,
+    "spa-200": 10,
+    "bot-wall": 2,
+    "check": 0
+  },
+  "rows": [
+    {
+      "n": 1,
+      "name": "Google AI Studio",
+      "url": "https://aistudio.google.com/",
+      "final_url": "https://aistudio.google.com/welcome",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 8,
+      "title": "Google AI Studio | Build with the Gemini API",
+      "codes": [
+        "GHOST_200_EMPTY_SHELL",
+        "MISSING_H1",
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 2,
+      "name": "OpenRouter Free Models",
+      "url": "https://openrouter.ai/models?q=:free",
+      "final_url": "https://openrouter.ai/models?q=:free",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1651,
+      "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRouterBatch var",
+      "codes": [
+        "LONG_TITLE"
+      ]
+    },
+    {
+      "n": 3,
+      "name": "Groq Cloud",
+      "url": "https://console.groq.com/",
+      "final_url": "https://console.groq.com/home",
+      "http_status": 200,
+      "state": "ok",
+      "words": 229,
+      "title": "GroqCloud",
+      "codes": [
+        "MISSING_META_DESC",
+        "MISSING_CANONICAL",
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 4,
+      "name": "Cerebras Inference",
+      "url": "https://cloud.cerebras.ai/",
+      "final_url": "https://cloud.cerebras.ai/",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 2,
+      "title": "Cerebras Cloud",
+      "codes": [
+        "GHOST_200_EMPTY_SHELL",
+        "MISSING_H1",
+        "MISSING_CANONICAL",
+        "MISSING_ROBOTS"
+      ]
+    },
+    {
+      "n": 5,
+      "name": "Cloudflare Workers AI",
+      "url": "https://developers.cloudflare.com/workers-ai/",
+      "final_url": "https://developers.cloudflare.com/workers-ai/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 800,
+      "title": "Overview · Cloudflare Workers AI docs",
+      "codes": [
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 6,
+      "name": "Hugging Face Inference",
+      "url": "https://huggingface.co/docs/inference-providers/index",
+      "final_url": "https://huggingface.co/docs/inference-providers/index",
+      "http_status": 200,
+      "state": "ok",
+      "words": 2690,
+      "title": "Inference Providers · Hugging Face",
+      "codes": [
+        "MULTIPLE_H1"
+      ]
+    },
+    {
+      "n": 7,
+      "name": "GitHub Models",
+      "url": "https://github.com/marketplace?type=models",
+      "final_url": "https://github.com/marketplace?type=models",
+      "http_status": 200,
+      "state": "ok",
+      "words": 428,
+      "title": "GitHub Models",
+      "codes": [
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 8,
+      "name": "Mistral La Plateforme",
+      "url": "https://console.mistral.ai/",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=cadd7460-4aa8-469e-a230-e51840cba7f2",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 29,
+      "title": "Login - Mistral AI",
+      "codes": [
+        "REDIRECT_CHAIN",
+        "GHOST_200_EMPTY_SHELL",
+        "MISSING_META_DESC",
+        "MISSING_CANONICAL",
+        "MISSING_ROBOTS"
+      ]
+    },
+    {
+      "n": 9,
+      "name": "Cohere Trial API",
+      "url": "https://dashboard.cohere.com/",
+      "final_url": "https://dashboard.cohere.com/welcome/login",
+      "http_status": 200,
+      "state": "ok",
+      "words": 35,
+      "title": "Login | Cohere",
+      "codes": [
+        "THIN_CONTENT_200"
+      ]
+    },
+    {
+      "n": 10,
+      "name": "NVIDIA NIM Build",
+      "url": "https://build.nvidia.com/",
+      "final_url": "https://build.nvidia.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 205,
+      "title": "Try NVIDIA NIM APIs",
+      "codes": [
+        "MISSING_ROBOTS"
+      ]
+    },
+    {
+      "n": 11,
+      "name": "GitHub Copilot Free",
+      "url": "https://github.com/features/copilot",
+      "final_url": "https://github.com/features/copilot",
+      "http_status": 200,
+      "state": "ok",
+      "words": 5739,
+      "title": "GitHub Copilot · Your AI coding agent · GitHub · GitHub",
+      "codes": [
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 12,
+      "name": "Google Gemini CLI",
+      "url": "https://github.com/google-gemini/gemini-cli",
+      "final_url": "https://github.com/google-gemini/gemini-cli",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1855,
+      "title": "GitHub - google-gemini/gemini-cli: An open-source AI agent that brings",
+      "codes": [
+        "LONG_TITLE",
+        "MISSING_CANONICAL",
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 13,
+      "name": "Claude.ai Free",
+      "url": "https://claude.ai/",
+      "final_url": "https://claude.ai/",
+      "http_status": 403,
+      "state": "bot-wall",
+      "words": 9,
+      "title": "Just a moment...",
+      "codes": [
+        "NON_200_STATUS",
+        "AI_BOT_BLOCKED"
+      ]
+    },
+    {
+      "n": 14,
+      "name": "ChatGPT Free",
+      "url": "https://chatgpt.com/",
+      "final_url": "https://chatgpt.com/",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 1,
+      "title": "ChatGPT",
+      "codes": [
+        "GHOST_200_EMPTY_SHELL",
+        "MISSING_H1",
+        "MISSING_META_DESC",
+        "MISSING_CANONICAL",
+        "SEARCH_BOT_BLOCKED"
+      ]
+    },
+    {
+      "n": 15,
+      "name": "Cursor Hobby",
+      "url": "https://www.cursor.com/",
+      "final_url": "https://cursor.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 707,
+      "title": "AI Coding Agent for Building Ambitious Software | Cursor",
+      "codes": []
+    },
+    {
+      "n": 16,
+      "name": "Continue",
+      "url": "https://continue.dev/",
+      "final_url": "https://continue.dev/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 111,
+      "title": "Continue (acquired by Cursor)",
+      "codes": [
+        "THIN_CONTENT_200",
+        "MISSING_CANONICAL",
+        "MISSING_ROBOTS"
+      ]
+    },
+    {
+      "n": 17,
+      "name": "Zed Editor",
+      "url": "https://zed.dev/",
+      "final_url": "https://zed.dev/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 3824,
+      "title": "Zed — Your last next editor",
+      "codes": [
+        "MISSING_CANONICAL"
+      ]
+    },
+    {
+      "n": 18,
+      "name": "Aider",
+      "url": "https://aider.chat/",
+      "final_url": "https://aider.chat/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 396,
+      "title": "Aider - AI Pair Programming in Your Terminal",
+      "codes": [
+        "MISSING_META_DESC",
+        "MISSING_CANONICAL"
+      ]
+    },
+    {
+      "n": 19,
+      "name": "Cloudflare Pages",
+      "url": "https://www.cloudflare.com/products/pages/",
+      "final_url": "https://www.cloudflare.com/products/pages/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1056,
+      "title": "Cloudflare Pages - Serverless Full-Stack Platform",
+      "codes": []
+    },
+    {
+      "n": 20,
+      "name": "Cloudflare Workers",
+      "url": "https://workers.cloudflare.com/",
+      "final_url": "https://www.cloudflare.com/products/workers/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1442,
+      "title": "Cloudflare Workers - Global Serverless Functions Platform",
+      "codes": [
+        "MULTIPLE_H1"
+      ]
+    },
+    {
+      "n": 21,
+      "name": "Vercel Hobby",
+      "url": "https://vercel.com/",
+      "final_url": "https://vercel.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 566,
+      "title": "Agentic Infrastructure - Vercel",
+      "codes": [
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 22,
+      "name": "Netlify Free",
+      "url": "https://www.netlify.com/",
+      "final_url": "https://www.netlify.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 936,
+      "title": "Where apps come to life | Netlify",
+      "codes": []
+    },
+    {
+      "n": 23,
+      "name": "GitHub Pages",
+      "url": "https://pages.github.com/",
+      "final_url": "https://pages.github.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 703,
+      "title": "GitHub Pages | Websites for you and your projects, hosted directly fro",
+      "codes": [
+        "LONG_TITLE",
+        "MULTIPLE_H1"
+      ]
+    },
+    {
+      "n": 24,
+      "name": "Supabase Free",
+      "url": "https://supabase.com/",
+      "final_url": "https://supabase.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1401,
+      "title": "Supabase | The Postgres Development PlatformOpenAI logoHugging Face lo",
+      "codes": [
+        "LONG_TITLE",
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 25,
+      "name": "Neon Postgres Free",
+      "url": "https://neon.tech/",
+      "final_url": "https://neon.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 922,
+      "title": "Neon — Postgres backends for apps and agents",
+      "codes": [
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 26,
+      "name": "Turso Free",
+      "url": "https://turso.tech/",
+      "final_url": "https://turso.tech/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1200,
+      "title": "Turso - Millions of Databases. One Architecture.",
+      "codes": []
+    },
+    {
+      "n": 27,
+      "name": "Upstash Redis Free",
+      "url": "https://upstash.com/",
+      "final_url": "https://upstash.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1512,
+      "title": "Upstash: Serverless Data Platform - Redis, Vector, SearchUpstashUpstas",
+      "codes": [
+        "LONG_TITLE"
+      ]
+    },
+    {
+      "n": 28,
+      "name": "Render Free",
+      "url": "https://render.com/",
+      "final_url": "https://render.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1476,
+      "title": "Render | The cloud for builders",
+      "codes": [
+        "BLOATED_LLMS_TXT"
+      ]
+    },
+    {
+      "n": 29,
+      "name": "real200",
+      "url": "https://makeplum.com/real200/",
+      "final_url": "https://makeplum.com/real200/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1627,
+      "title": "real200 — Free HTTP 200 Checker & AI Crawler Audit",
+      "codes": []
+    },
+    {
+      "n": 30,
+      "name": "Google Search Console",
+      "url": "https://search.google.com/search-console/about",
+      "final_url": "https://search.google.com/search-console/about",
+      "http_status": 200,
+      "state": "ok",
+      "words": 346,
+      "title": "Google Search Console",
+      "codes": [
+        "MISSING_H1",
+        "MISSING_META_DESC",
+        "MISSING_ROBOTS"
+      ]
+    },
+    {
+      "n": 31,
+      "name": "Bing Webmaster Tools",
+      "url": "https://www.bing.com/webmasters/about",
+      "final_url": "https://www.bing.com/webmasters/about",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 12,
+      "title": "Bing Webmaster Tools",
+      "codes": [
+        "GHOST_200_EMPTY_SHELL",
+        "MISSING_H1",
+        "MISSING_CANONICAL"
+      ]
+    },
+    {
+      "n": 32,
+      "name": "PageSpeed Insights",
+      "url": "https://pagespeed.web.dev/",
+      "final_url": "https://pagespeed.web.dev/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 95,
+      "title": "PageSpeed Insights",
+      "codes": [
+        "THIN_CONTENT_200",
+        "MISSING_META_DESC",
+        "MISSING_ROBOTS"
+      ]
+    },
+    {
+      "n": 33,
+      "name": "Qualys SSL Labs",
+      "url": "https://www.ssllabs.com/ssltest/",
+      "final_url": "https://www.ssllabs.com/ssltest/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 246,
+      "title": "SSL Server Test (Powered by Qualys SSL Labs)",
+      "codes": [
+        "MISSING_CANONICAL"
+      ]
+    },
+    {
+      "n": 34,
+      "name": "UptimeRobot Free",
+      "url": "https://uptimerobot.com/",
+      "final_url": "https://uptimerobot.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 2342,
+      "title": "UptimeRobot: Free Website Monitoring Service",
+      "codes": []
+    },
+    {
+      "n": 35,
+      "name": "DNSChecker",
+      "url": "https://dnschecker.org/",
+      "final_url": "https://dnschecker.org/",
+      "http_status": 403,
+      "state": "bot-wall",
+      "words": 9,
+      "title": "Just a moment...",
+      "codes": [
+        "NON_200_STATUS"
+      ]
+    },
+    {
+      "n": 36,
+      "name": "Schema Markup Validator",
+      "url": "https://validator.schema.org/",
+      "final_url": "https://validator.schema.org/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 125,
+      "title": "Schema-opmaakvalidator",
+      "codes": [
+        "MISSING_H1",
+        "MISSING_META_DESC"
+      ]
+    },
+    {
+      "n": 37,
+      "name": "Excalidraw",
+      "url": "https://excalidraw.com/",
+      "final_url": "https://excalidraw.com/",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 12,
+      "title": "Excalidraw Whiteboard",
+      "codes": [
+        "GHOST_200_EMPTY_SHELL"
+      ]
+    },
+    {
+      "n": 38,
+      "name": "Mermaid Live Editor",
+      "url": "https://mermaid.live/",
+      "final_url": "https://mermaid.live/",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 7,
+      "title": "Online FlowChart & Diagrams Editor - Mermaid Live Editor",
+      "codes": [
+        "GHOST_200_EMPTY_SHELL",
+        "MISSING_H1",
+        "MISSING_CANONICAL"
+      ]
+    },
+    {
+      "n": 39,
+      "name": "tldraw",
+      "url": "https://www.tldraw.com/",
+      "final_url": "https://www.tldraw.com/",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 19,
+      "title": "tldraw • very good free whiteboard",
+      "codes": [
+        "GHOST_200_EMPTY_SHELL",
+        "MISSING_CANONICAL",
+        "SEARCH_BOT_BLOCKED"
+      ]
+    },
+    {
+      "n": 40,
+      "name": "Photopea",
+      "url": "https://www.photopea.com/",
+      "final_url": "https://www.photopea.com/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 441,
+      "title": "Photopea | Online Photo Editor",
+      "codes": []
+    },
+    {
+      "n": 41,
+      "name": "Ray.so",
+      "url": "https://www.ray.so/",
+      "final_url": "https://www.ray.so/",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 13,
+      "title": "Create beautiful images of your code",
+      "codes": [
+        "GHOST_200_EMPTY_SHELL",
+        "MISSING_H1",
+        "MISSING_CANONICAL"
+      ]
+    },
+    {
+      "n": 42,
+      "name": "MakePlum Shots",
+      "url": "https://makeplum.com/shots/",
+      "final_url": "https://makeplum.com/shots/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 408,
+      "title": "Free Screenshot Mockup Generator — Browser Shots Studio",
+      "codes": []
+    },
+    {
+      "n": 43,
+      "name": "MakePlum Decks",
+      "url": "https://makeplum.com/decks/",
+      "final_url": "https://makeplum.com/decks/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 902,
+      "title": "Interactive HTML Pitch Decks & Web PPT Kit | MakePlum",
+      "codes": []
+    },
+    {
+      "n": 44,
+      "name": "Hoppscotch",
+      "url": "https://hoppscotch.io/",
+      "final_url": "https://hoppscotch.io/",
+      "http_status": 200,
+      "state": "spa-200",
+      "words": 6,
+      "title": "Hoppscotch • Open source API development ecosystem",
+      "codes": [
+        "GHOST_200_EMPTY_SHELL",
+        "MISSING_H1",
+        "MISSING_CANONICAL"
+      ]
+    },
+    {
+      "n": 45,
+      "name": "MakePlum Free AI Radar",
+      "url": "https://makeplum.com/free-ai/",
+      "final_url": "https://makeplum.com/free-ai/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 857,
+      "title": "Free AI API Credits & Quota Reset Radar | MakePlum",
+      "codes": []
+    },
+    {
+      "n": 46,
+      "name": "GitHub Student Developer Pack",
+      "url": "https://education.github.com/pack",
+      "final_url": "https://education.github.com/pack",
+      "http_status": 200,
+      "state": "ok",
+      "words": 5010,
+      "title": "GitHub Student Developer Pack - GitHub Education",
+      "codes": [
+        "MULTIPLE_H1",
+        "MISSING_CANONICAL"
+      ]
+    },
+    {
+      "n": 47,
+      "name": "Google Cloud Free Trial",
+      "url": "https://cloud.google.com/free",
+      "final_url": "https://cloud.google.com/free",
+      "http_status": 200,
+      "state": "ok",
+      "words": 6337,
+      "title": "Free Trial and Free Tier Services and Products | Google Cloud",
+      "codes": [
+        "BLOATED_LLMS_TXT",
+        "DEAD_CTA_LINK"
+      ]
+    },
+    {
+      "n": 48,
+      "name": "Microsoft for Startups",
+      "url": "https://www.microsoft.com/en-us/startups",
+      "final_url": "https://www.microsoft.com/en-us/startups",
+      "http_status": 200,
+      "state": "ok",
+      "words": 2843,
+      "title": "Microsoft for Startups | MicrosoftYour Privacy Choices Opt-Out IconYou",
+      "codes": [
+        "LONG_TITLE"
+      ]
+    },
+    {
+      "n": 49,
+      "name": "AWS Activate Founders",
+      "url": "https://aws.amazon.com/activate/",
+      "final_url": "https://aws.amazon.com/startups/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 4337,
+      "title": "AWS for Startups - Amazon Web Services (AWS) x facebook linkedin insta",
+      "codes": [
+        "REDIRECT_CHAIN",
+        "LONG_TITLE"
+      ]
+    },
+    {
+      "n": 50,
+      "name": "Oracle Cloud Always Free",
+      "url": "https://www.oracle.com/cloud/free/",
+      "final_url": "https://www.oracle.com/cloud/free/",
+      "http_status": 200,
+      "state": "ok",
+      "words": 1147,
+      "title": "Oracle Cloud Free Tier | Oracle",
+      "codes": []
+    }
+  ]
+}

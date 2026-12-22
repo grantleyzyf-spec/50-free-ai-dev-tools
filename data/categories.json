@@ -1,0 +1,32 @@
+[
+  {
+    "id": "llm-apis",
+    "title": "Free LLM APIs & Inference Tiers",
+    "blurb": "Official $0 developer API keys and free inference pools with explicit daily or monthly rate caps."
+  },
+  {
+    "id": "coding-agents",
+    "title": "Free AI Coding Agents & Editors",
+    "blurb": "Terminal agents, AI-native editors, and free chat tiers for writing, refactoring, and reviewing code."
+  },
+  {
+    "id": "hosting-data",
+    "title": "Free Hosting, Databases & Edge Infra",
+    "blurb": "Production-ready $0 tiers for static sites, edge functions, Postgres, SQLite, and Redis."
+  },
+  {
+    "id": "audit-monitoring",
+    "title": "Free Site Audit, SEO & Monitoring Tools",
+    "blurb": "Zero-cost checks for HTTP truth, Core Web Vitals, TLS, DNS, search indexing, and uptime."
+  },
+  {
+    "id": "design-dev-utils",
+    "title": "Free Browser Design, Docs & Dev Utilities",
+    "blurb": "Zero-install browser studios for diagrams, APIs, screenshots, decks, and image editing."
+  },
+  {
+    "id": "credits-packs",
+    "title": "Free Student, Startup & Cloud Credit Packs",
+    "blurb": "Official cloud grants, student bundles, and always-free compute tiers."
+  }
+]
