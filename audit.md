@@ -4,9 +4,9 @@ Last run: **2026-12-22** across all **50** URLs using [`real200`](https://github
 
 | Bucket | Count | Meaning |
 |---|--:|---|
-| `ok` | 38 | Returns HTTP 200 with readable server-rendered HTML |
+| `ok` | 39 | Returns HTTP 200 with readable server-rendered HTML |
 | `spa-200` | 10 | Returns HTTP 200 client-side JS app shell (<30 raw HTML words; works in browsers) |
-| `bot-wall` | 2 | Behind Cloudflare/WAF anti-bot challenge (403/429/202 or 200 challenge interstitial) |
+| `bot-wall` | 1 | Behind Cloudflare/WAF anti-bot challenge (403/429/202 or 200 challenge interstitial) |
 | `check` | 0 | Timeout, TLS quirk, or non-200 status needing manual spot-check |
 
 ## Full Results
@@ -47,8 +47,8 @@ Last run: **2026-12-22** across all **50** URLs using [`real200`](https://github
 | 32 | [PageSpeed Insights](https://pagespeed.web.dev/) | 200 | `ok` | PageSpeed Insights |
 | 33 | [Qualys SSL Labs](https://www.ssllabs.com/ssltest/) | 200 | `ok` | SSL Server Test (Powered by Qualys SSL Labs) |
 | 34 | [UptimeRobot Free](https://uptimerobot.com/) | 200 | `ok` | UptimeRobot: Free Website Monitoring Service |
-| 35 | [DNSChecker](https://dnschecker.org/) | 403 | `bot-wall` | Just a moment... |
-| 36 | [Schema Markup Validator](https://validator.schema.org/) | 200 | `ok` | Schema-opmaakvalidator |
+| 35 | [DNSChecker](https://dnschecker.org/) | 200 | `ok` | DNS Checker - DNS Check Propagation Tool |
+| 36 | [Schema Markup Validator](https://validator.schema.org/) | 200 | `ok` | Schema Markup Validator |
 | 37 | [Excalidraw](https://excalidraw.com/) | 200 | `spa-200` | Excalidraw Whiteboard |
 | 38 | [Mermaid Live Editor](https://mermaid.live/) | 200 | `spa-200` | Online FlowChart & Diagrams Editor - Mermaid Live Editor |
 | 39 | [tldraw](https://www.tldraw.com/) | 200 | `spa-200` | tldraw • very good free whiteboard |

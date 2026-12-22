@@ -3,9 +3,9 @@
   "real200_version": "0.5.4",
   "total": 50,
   "counts": {
-    "ok": 38,
+    "ok": 39,
     "spa-200": 10,
-    "bot-wall": 2,
+    "bot-wall": 1,
     "check": 0
   },
   "rows": [
@@ -31,7 +31,7 @@
       "final_url": "https://openrouter.ai/models?q=:free",
       "http_status": 200,
       "state": "ok",
-      "words": 1651,
+      "words": 1672,
       "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRouterBatch var",
       "codes": [
         "LONG_TITLE"
@@ -111,7 +111,7 @@
       "n": 8,
       "name": "Mistral La Plateforme",
       "url": "https://console.mistral.ai/",
-      "final_url": "https://v2.auth.mistral.ai/login?flow=cadd7460-4aa8-469e-a230-e51840cba7f2",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=b97fe174-b1f2-47fa-8515-cee0c4c79f5e",
       "http_status": 200,
       "state": "spa-200",
       "words": 29,
@@ -218,7 +218,9 @@
       "state": "ok",
       "words": 707,
       "title": "AI Coding Agent for Building Ambitious Software | Cursor",
-      "codes": []
+      "codes": [
+        "BLOATED_LLMS_TXT"
+      ]
     },
     {
       "n": 16,
@@ -451,7 +453,7 @@
       "final_url": "https://www.ssllabs.com/ssltest/",
       "http_status": 200,
       "state": "ok",
-      "words": 246,
+      "words": 247,
       "title": "SSL Server Test (Powered by Qualys SSL Labs)",
       "codes": [
         "MISSING_CANONICAL"
@@ -464,7 +466,7 @@
       "final_url": "https://uptimerobot.com/",
       "http_status": 200,
       "state": "ok",
-      "words": 2342,
+      "words": 2344,
       "title": "UptimeRobot: Free Website Monitoring Service",
       "codes": []
     },
@@ -473,12 +475,12 @@
       "name": "DNSChecker",
       "url": "https://dnschecker.org/",
       "final_url": "https://dnschecker.org/",
-      "http_status": 403,
-      "state": "bot-wall",
-      "words": 9,
-      "title": "Just a moment...",
+      "http_status": 200,
+      "state": "ok",
+      "words": 2852,
+      "title": "DNS Checker - DNS Check Propagation Tool",
       "codes": [
-        "NON_200_STATUS"
+        "MULTIPLE_H1"
       ]
     },
     {
@@ -488,9 +490,10 @@
       "final_url": "https://validator.schema.org/",
       "http_status": 200,
       "state": "ok",
-      "words": 125,
-      "title": "Schema-opmaakvalidator",
+      "words": 119,
+      "title": "Schema Markup Validator",
       "codes": [
+        "THIN_CONTENT_200",
         "MISSING_H1",
         "MISSING_META_DESC"
       ]
@@ -561,7 +564,8 @@
       "codes": [
         "GHOST_200_EMPTY_SHELL",
         "MISSING_H1",
-        "MISSING_CANONICAL"
+        "MISSING_CANONICAL",
+        "BLOATED_LLMS_TXT"
       ]
     },
     {
@@ -633,7 +637,7 @@
       "final_url": "https://cloud.google.com/free",
       "http_status": 200,
       "state": "ok",
-      "words": 6337,
+      "words": 6339,
       "title": "Free Trial and Free Tier Services and Products | Google Cloud",
       "codes": [
         "BLOATED_LLMS_TXT",
