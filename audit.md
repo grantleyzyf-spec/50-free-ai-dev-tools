@@ -1,20 +1,20 @@
 # Automated Link & HTTP-200 Truth Audit
 
-Last run: **2026-12-22** across all **50** URLs using [`real200`](https://github.com/grantleyzyf-spec/real200) `v0.5.4`.
+Last run: **2026-12-23** across all **50** URLs using [`real200`](https://github.com/grantleyzyf-spec/real200) `v0.5.4`.
 
 | Bucket | Count | Meaning |
 |---|--:|---|
-| `ok` | 39 | Returns HTTP 200 with readable server-rendered HTML |
+| `ok` | 38 | Returns HTTP 200 with readable server-rendered HTML |
 | `spa-200` | 10 | Returns HTTP 200 client-side JS app shell (<30 raw HTML words; works in browsers) |
 | `bot-wall` | 1 | Behind Cloudflare/WAF anti-bot challenge (403/429/202 or 200 challenge interstitial) |
-| `check` | 0 | Timeout, TLS quirk, or non-200 status needing manual spot-check |
+| `check` | 1 | Timeout, TLS quirk, or non-200 status needing manual spot-check |
 
 ## Full Results
 
 | # | Tool | HTTP | Bucket | Notes |
 |--:|---|--:|---|---|
 | 1 | [Google AI Studio](https://aistudio.google.com/) | 200 | `spa-200` | Google AI Studio / Build with the Gemini API |
-| 2 | [OpenRouter Free Models](https://openrouter.ai/models?q=:free) | 200 | `ok` | Compare AI Models: Pricing, Context & Benchmarks / OpenRouterBatch var |
+| 2 | [OpenRouter Free Models](https://openrouter.ai/models?q=:free) | 200 | `ok` | Compare AI Models: Pricing, Context & Benchmarks / OpenRouterFree vari |
 | 3 | [Groq Cloud](https://console.groq.com/) | 200 | `ok` | GroqCloud |
 | 4 | [Cerebras Inference](https://cloud.cerebras.ai/) | 200 | `spa-200` | Cerebras Cloud |
 | 5 | [Cloudflare Workers AI](https://developers.cloudflare.com/workers-ai/) | 200 | `ok` | Overview · Cloudflare Workers AI docs |
@@ -22,7 +22,7 @@ Last run: **2026-12-22** across all **50** URLs using [`real200`](https://github
 | 7 | [GitHub Models](https://github.com/marketplace?type=models) | 200 | `ok` | GitHub Models |
 | 8 | [Mistral La Plateforme](https://console.mistral.ai/) | 200 | `spa-200` | Login - Mistral AI |
 | 9 | [Cohere Trial API](https://dashboard.cohere.com/) | 200 | `ok` | Login / Cohere |
-| 10 | [NVIDIA NIM Build](https://build.nvidia.com/) | 200 | `ok` | Try NVIDIA NIM APIs |
+| 10 | [NVIDIA NIM Build](https://build.nvidia.com/) | 0 | `check` | NON_200_STATUS, MISSING_ROBOTS |
 | 11 | [GitHub Copilot Free](https://github.com/features/copilot) | 200 | `ok` | GitHub Copilot · Your AI coding agent · GitHub · GitHub |
 | 12 | [Google Gemini CLI](https://github.com/google-gemini/gemini-cli) | 200 | `ok` | GitHub - google-gemini/gemini-cli: An open-source AI agent that brings |
 | 13 | [Claude.ai Free](https://claude.ai/) | 403 | `bot-wall` | Just a moment... |
