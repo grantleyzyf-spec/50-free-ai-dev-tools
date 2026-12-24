@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-23",
+  "checked_at": "2026-12-24",
   "real200_version": "0.5.4",
   "total": 50,
   "counts": {
-    "ok": 38,
+    "ok": 39,
     "spa-200": 10,
     "bot-wall": 1,
-    "check": 1
+    "check": 0
   },
   "rows": [
     {
@@ -31,7 +31,7 @@
       "final_url": "https://openrouter.ai/models?q=:free",
       "http_status": 200,
       "state": "ok",
-      "words": 1866,
+      "words": 1514,
       "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRouterFree vari",
       "codes": [
         "LONG_TITLE"
@@ -111,7 +111,7 @@
       "n": 8,
       "name": "Mistral La Plateforme",
       "url": "https://console.mistral.ai/",
-      "final_url": "https://v2.auth.mistral.ai/login?flow=59a82334-d7e6-45a3-ba41-088f498c49aa",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=0b1b0708-7056-44e3-b445-70733b7da4e3",
       "http_status": 200,
       "state": "spa-200",
       "words": 29,
@@ -142,12 +142,11 @@
       "name": "NVIDIA NIM Build",
       "url": "https://build.nvidia.com/",
       "final_url": "https://build.nvidia.com/",
-      "http_status": 0,
-      "state": "check",
-      "words": 0,
-      "title": "",
+      "http_status": 200,
+      "state": "ok",
+      "words": 205,
+      "title": "Try NVIDIA NIM APIs",
       "codes": [
-        "NON_200_STATUS",
         "MISSING_ROBOTS"
       ]
     },
@@ -183,7 +182,7 @@
       "n": 13,
       "name": "Claude.ai Free",
       "url": "https://claude.ai/",
-      "final_url": "https://claude.ai/login",
+      "final_url": "https://claude.ai/",
       "http_status": 403,
       "state": "bot-wall",
       "words": 9,
@@ -348,7 +347,7 @@
       "final_url": "https://neon.com/",
       "http_status": 200,
       "state": "ok",
-      "words": 922,
+      "words": 951,
       "title": "Neon — Postgres backends for apps and agents",
       "codes": [
         "BLOATED_LLMS_TXT"
@@ -385,7 +384,7 @@
       "final_url": "https://render.com/",
       "http_status": 200,
       "state": "ok",
-      "words": 1476,
+      "words": 1490,
       "title": "Render | The cloud for builders",
       "codes": [
         "BLOATED_LLMS_TXT"
@@ -398,7 +397,7 @@
       "final_url": "https://makeplum.com/real200/",
       "http_status": 200,
       "state": "ok",
-      "words": 1625,
+      "words": 1673,
       "title": "real200 — Free HTTP 200 Checker & AI Crawler Audit",
       "codes": []
     },
@@ -454,7 +453,7 @@
       "final_url": "https://www.ssllabs.com/ssltest/",
       "http_status": 200,
       "state": "ok",
-      "words": 251,
+      "words": 248,
       "title": "SSL Server Test (Powered by Qualys SSL Labs)",
       "codes": [
         "MISSING_CANONICAL"
@@ -467,7 +466,7 @@
       "final_url": "https://uptimerobot.com/",
       "http_status": 200,
       "state": "ok",
-      "words": 2344,
+      "words": 2342,
       "title": "UptimeRobot: Free Website Monitoring Service",
       "codes": []
     },
@@ -576,7 +575,7 @@
       "final_url": "https://makeplum.com/shots/",
       "http_status": 200,
       "state": "ok",
-      "words": 408,
+      "words": 458,
       "title": "Free Screenshot Mockup Generator — Browser Shots Studio",
       "codes": []
     },
@@ -587,7 +586,7 @@
       "final_url": "https://makeplum.com/decks/",
       "http_status": 200,
       "state": "ok",
-      "words": 902,
+      "words": 952,
       "title": "Interactive HTML Pitch Decks & Web PPT Kit | MakePlum",
       "codes": []
     },
@@ -613,7 +612,7 @@
       "final_url": "https://makeplum.com/free-ai/",
       "http_status": 200,
       "state": "ok",
-      "words": 857,
+      "words": 907,
       "title": "Free AI API Credits & Quota Reset Radar | MakePlum",
       "codes": []
     },
