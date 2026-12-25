@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-24",
+  "checked_at": "2026-12-25",
   "real200_version": "0.5.4",
   "total": 50,
   "counts": {
@@ -31,7 +31,7 @@
       "final_url": "https://openrouter.ai/models?q=:free",
       "http_status": 200,
       "state": "ok",
-      "words": 1514,
+      "words": 1553,
       "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRouterFree vari",
       "codes": [
         "LONG_TITLE"
@@ -111,7 +111,7 @@
       "n": 8,
       "name": "Mistral La Plateforme",
       "url": "https://console.mistral.ai/",
-      "final_url": "https://v2.auth.mistral.ai/login?flow=0b1b0708-7056-44e3-b445-70733b7da4e3",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=d17a60b9-fe01-4a42-8022-0f00431d77fe",
       "http_status": 200,
       "state": "spa-200",
       "words": 29,
@@ -397,7 +397,7 @@
       "final_url": "https://makeplum.com/real200/",
       "http_status": 200,
       "state": "ok",
-      "words": 1673,
+      "words": 1625,
       "title": "real200 — Free HTTP 200 Checker & AI Crawler Audit",
       "codes": []
     },
@@ -466,7 +466,7 @@
       "final_url": "https://uptimerobot.com/",
       "http_status": 200,
       "state": "ok",
-      "words": 2342,
+      "words": 2344,
       "title": "UptimeRobot: Free Website Monitoring Service",
       "codes": []
     },
@@ -477,7 +477,7 @@
       "final_url": "https://dnschecker.org/",
       "http_status": 200,
       "state": "ok",
-      "words": 2852,
+      "words": 2850,
       "title": "DNS Checker - DNS Check Propagation Tool",
       "codes": [
         "MULTIPLE_H1"

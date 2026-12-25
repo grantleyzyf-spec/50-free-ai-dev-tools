@@ -3,7 +3,7 @@
 
 50 official `$0` AI APIs, coding agents, hosting tiers, site-audit tools, and developer credit packs — hard-capped at 50 entries so every link stays curated and verified.
 
-![50 Tools](https://img.shields.io/badge/tools-50-1f4e43?style=flat-square) ![6 Categories](https://img.shields.io/badge/categories-6-d96b43?style=flat-square) ![Checked 2026-12-24](https://img.shields.io/badge/real200_checked-2026--12--24-2563eb?style=flat-square) ![MIT License](https://img.shields.io/badge/license-MIT-16a34a?style=flat-square)
+![50 Tools](https://img.shields.io/badge/tools-50-1f4e43?style=flat-square) ![6 Categories](https://img.shields.io/badge/categories-6-d96b43?style=flat-square) ![Checked 2026-12-25](https://img.shields.io/badge/real200_checked-2026--12--25-2563eb?style=flat-square) ![MIT License](https://img.shields.io/badge/license-MIT-16a34a?style=flat-square)
 
 **[Live Quota Reset Radar (makeplum.com/free-ai)](https://makeplum.com/free-ai/)** · [Categories](#categories) · [Labels](#labels) · [Daily Audit (`real200`)](audit.md) · [Contribute](#contributing)
 
