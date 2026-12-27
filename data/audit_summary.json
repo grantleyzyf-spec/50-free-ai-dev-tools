@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-26",
+  "checked_at": "2026-12-27",
   "real200_version": "0.5.4",
   "total": 50,
   "counts": {
@@ -31,7 +31,7 @@
       "final_url": "https://openrouter.ai/models?q=:free",
       "http_status": 200,
       "state": "ok",
-      "words": 1578,
+      "words": 1584,
       "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRouterFree vari",
       "codes": [
         "LONG_TITLE"
@@ -111,7 +111,7 @@
       "n": 8,
       "name": "Mistral La Plateforme",
       "url": "https://console.mistral.ai/",
-      "final_url": "https://v2.auth.mistral.ai/login?flow=9c9080b8-d174-406b-a947-3d1a8e658747",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=acee8186-46a6-4e6f-9e0a-1b755b5db5ca",
       "http_status": 200,
       "state": "spa-200",
       "words": 29,
@@ -453,7 +453,7 @@
       "final_url": "https://www.ssllabs.com/ssltest/",
       "http_status": 200,
       "state": "ok",
-      "words": 256,
+      "words": 252,
       "title": "SSL Server Test (Powered by Qualys SSL Labs)",
       "codes": [
         "MISSING_CANONICAL"
@@ -466,7 +466,7 @@
       "final_url": "https://uptimerobot.com/",
       "http_status": 200,
       "state": "ok",
-      "words": 2342,
+      "words": 2344,
       "title": "UptimeRobot: Free Website Monitoring Service",
       "codes": []
     },
