@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-28",
+  "checked_at": "2026-12-29",
   "real200_version": "0.5.4",
   "total": 50,
   "counts": {
@@ -31,7 +31,7 @@
       "final_url": "https://openrouter.ai/models?q=:free",
       "http_status": 200,
       "state": "ok",
-      "words": 1584,
+      "words": 1590,
       "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRouterFree vari",
       "codes": [
         "LONG_TITLE"
@@ -111,7 +111,7 @@
       "n": 8,
       "name": "Mistral La Plateforme",
       "url": "https://console.mistral.ai/",
-      "final_url": "https://v2.auth.mistral.ai/login?flow=bf4e3a79-2e1e-420d-b4f5-15317e69ff11",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=d5001f02-94a5-447c-8a5d-8316fe24c7a2",
       "http_status": 200,
       "state": "spa-200",
       "words": 29,
@@ -371,7 +371,7 @@
       "final_url": "https://upstash.com/",
       "http_status": 200,
       "state": "ok",
-      "words": 1512,
+      "words": 1453,
       "title": "Upstash: Serverless Data Platform - Redis, Vector, SearchUpstashUpstas",
       "codes": [
         "LONG_TITLE"
@@ -453,7 +453,7 @@
       "final_url": "https://www.ssllabs.com/ssltest/",
       "http_status": 200,
       "state": "ok",
-      "words": 254,
+      "words": 252,
       "title": "SSL Server Test (Powered by Qualys SSL Labs)",
       "codes": [
         "MISSING_CANONICAL"
