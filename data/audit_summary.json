@@ -1,12 +1,12 @@
 {
-  "checked_at": "2026-12-30",
+  "checked_at": "2026-12-31",
   "real200_version": "0.5.4",
   "total": 50,
   "counts": {
-    "ok": 39,
+    "ok": 38,
     "spa-200": 10,
     "bot-wall": 1,
-    "check": 0
+    "check": 1
   },
   "rows": [
     {
@@ -31,7 +31,7 @@
       "final_url": "https://openrouter.ai/models?q=:free",
       "http_status": 200,
       "state": "ok",
-      "words": 1591,
+      "words": 1592,
       "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRouterFree vari",
       "codes": [
         "LONG_TITLE"
@@ -111,7 +111,7 @@
       "n": 8,
       "name": "Mistral La Plateforme",
       "url": "https://console.mistral.ai/",
-      "final_url": "https://v2.auth.mistral.ai/login?flow=bf073970-82b0-43c0-aa3f-b0542a815403",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=a601d977-5edf-4f33-82a2-b915287f8ee1",
       "http_status": 200,
       "state": "spa-200",
       "words": 29,
@@ -142,11 +142,12 @@
       "name": "NVIDIA NIM Build",
       "url": "https://build.nvidia.com/",
       "final_url": "https://build.nvidia.com/",
-      "http_status": 200,
-      "state": "ok",
-      "words": 205,
-      "title": "Try NVIDIA NIM APIs",
+      "http_status": 0,
+      "state": "check",
+      "words": 0,
+      "title": "",
       "codes": [
+        "NON_200_STATUS",
         "MISSING_ROBOTS"
       ]
     },
@@ -347,7 +348,7 @@
       "final_url": "https://neon.com/",
       "http_status": 200,
       "state": "ok",
-      "words": 958,
+      "words": 951,
       "title": "Neon — Postgres backends for apps and agents",
       "codes": [
         "BLOATED_LLMS_TXT"
@@ -453,7 +454,7 @@
       "final_url": "https://www.ssllabs.com/ssltest/",
       "http_status": 200,
       "state": "ok",
-      "words": 256,
+      "words": 240,
       "title": "SSL Server Test (Powered by Qualys SSL Labs)",
       "codes": [
         "MISSING_CANONICAL"
