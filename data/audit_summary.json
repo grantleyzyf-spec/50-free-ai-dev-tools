@@ -1,5 +1,5 @@
 {
-  "checked_at": "2027-01-01",
+  "checked_at": "2027-01-02",
   "real200_version": "0.5.4",
   "total": 50,
   "counts": {
@@ -31,7 +31,7 @@
       "final_url": "https://openrouter.ai/models?q=:free",
       "http_status": 200,
       "state": "ok",
-      "words": 1620,
+      "words": 1623,
       "title": "Compare AI Models: Pricing, Context & Benchmarks | OpenRouterFree vari",
       "codes": [
         "LONG_TITLE"
@@ -111,7 +111,7 @@
       "n": 8,
       "name": "Mistral La Plateforme",
       "url": "https://console.mistral.ai/",
-      "final_url": "https://v2.auth.mistral.ai/login?flow=662594bb-83d7-4b01-a3cd-6cb3a20808e0",
+      "final_url": "https://v2.auth.mistral.ai/login?flow=55aef714-0e89-490a-a9bf-09d2c7df0a38",
       "http_status": 200,
       "state": "spa-200",
       "words": 29,
@@ -453,7 +453,7 @@
       "final_url": "https://www.ssllabs.com/ssltest/",
       "http_status": 200,
       "state": "ok",
-      "words": 254,
+      "words": 255,
       "title": "SSL Server Test (Powered by Qualys SSL Labs)",
       "codes": [
         "MISSING_CANONICAL"
@@ -466,7 +466,7 @@
       "final_url": "https://uptimerobot.com/",
       "http_status": 200,
       "state": "ok",
-      "words": 2342,
+      "words": 2344,
       "title": "UptimeRobot: Free Website Monitoring Service",
       "codes": []
     },
@@ -477,7 +477,7 @@
       "final_url": "https://dnschecker.org/",
       "http_status": 200,
       "state": "ok",
-      "words": 2850,
+      "words": 2848,
       "title": "DNS Checker - DNS Check Propagation Tool",
       "codes": [
         "MULTIPLE_H1"
